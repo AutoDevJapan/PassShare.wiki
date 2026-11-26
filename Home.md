@@ -16,4 +16,5 @@ PassShareは、サイトごとのログイン情報を「パスワードボッ�
 - [PassShare公式サイト](https://pass-share.bm1314.net/) · [配布ファイル](https://github.com/AutoDevJapan/PassShare/releases/latest) · [更新履歴](https://github.com/AutoDevJapan/PassShare/blob/main/CHANGELOG.md)
 - [利用規約](https://pass-share.bm1314.net/terms) · [プライバシーポリシー](https://pass-share.bm1314.net/privacy) · [よくある質問](https://pass-share.bm1314.net/faq)
 - 操作や契約については、AutoDevJapanへお問い合わせください。[メールで問い合わせる](mailto:contact@autodevjapan.com)
-- ソースコードの利用条件は [GNU AGPL v3のみ](https://github.com/AutoDevJapan/PassShare/blob/main/LICENSE) と [商用ライセンスの案内](https://github.com/AutoDevJapan/PassShare/blob/main/COMMERCIAL-LICENSE.md) を参照してください。
+- 現行 `main` のオリジナルコードには [GNU AGPL v3のみ](https://github.com/AutoDevJapan/PassShare/blob/main/LICENSE) が適用されます。[商用ライセンスの案内](https://github.com/AutoDevJapan/PassShare/blob/main/COMMERCIAL-LICENSE.md)
+- 公開済みの v1.1.0 のソースには、そのタグに記載された [MITライセンス](https://github.com/AutoDevJapan/PassShare/blob/v1.1.0/LICENSE) が適用されます。
